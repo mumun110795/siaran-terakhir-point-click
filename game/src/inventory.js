@@ -81,7 +81,7 @@ export function drawInventory(ctx, state) {
     ctx.fillStyle = '#f2e3bb';
     ctx.font = 'bold 20px Georgia, serif';
     ctx.fillText(item.label, sx + 74, y + h / 2 - 2);
-    ctx.font = '16px Georgia, serif';
+    ctx.font = '18px Georgia, serif';
     ctx.fillStyle = '#b9c2e8';
     ctx.fillText(item.id === 'tube' ? (state.tubeFitted ? 'sudah terpasang' : 'untuk penguat') : 'klik: baca urutan', sx + 74, y + h / 2 + 24);
   });

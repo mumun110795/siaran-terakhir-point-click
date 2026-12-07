@@ -210,7 +210,7 @@ function radio(ctx, rng, state) {
   ctx.stroke();
   // dial caption: what the needle hears right now
   ctx.fillStyle = state.caught ? '#1e5c2e' : '#6b5518';
-  ctx.font = 'bold 17px Georgia, serif';
+  ctx.font = 'bold 19px Georgia, serif';
   ctx.fillText(state.caught ? 'SIARAN JERNIH' : state.tuned ? `jarum di ${state.tuned}` : 'statis…', x + 158, y + 122 - 4);
   // two knobs under the dial
   for (const kx of [x + 176, x + 262]) {
@@ -226,9 +226,8 @@ function radio(ctx, rng, state) {
     ctx.fillRect(kx - 2, y + 156, 4, 12);
   }
   ctx.fillStyle = '#e8d9b0';
-  ctx.font = 'bold 16px Georgia, serif';
-  ctx.fillText('GELOMBANG', x + 30, y + 216);
-  ctx.fillText('PENDEK', x + 30, y + 236 - 6);
+  ctx.font = 'bold 19px Georgia, serif';
+  ctx.fillText('GELOMBANG PENDEK', x + 148, y + 26);
 }
 
 function amplifier(ctx, rng, state) {
